@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-secondary: #e5e5e5;       
+  --color-secondary-hover: #d4d4d4;  
+  --color-secondary-border: #a3a3a3; 
+  --color-secondary-text: #737373;   
+  --color-secondary-dark: #262626;   
+  --color-secondary-dark-hover: #171717;
+}
+*::webkit-scrollbar-thumb {
+  @apply bg-secondary-dark rounded-full
+}
+.scrollbar-hidden::-webkit-scrollbar-thumb {
+  @apply bg-transparent;
+}
+.scrollbar-hidden::-webkit-scrollbar {
+  @apply bg-transparent w-2;
+}
+.scrollbar-hidden:hover::-webkit-scrollbar {
+  @apply bg-secondary-border;
+}
